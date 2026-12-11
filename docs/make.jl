@@ -41,8 +41,10 @@ docs = [multidocref("CImGui"),
                                    ]),
                             Column("Widgets & Themes",
                                    [
+                                       link("ImGuiExtra"),
                                        link("ImGuiThemes"),
-                                       multidocref("ImGuiNodeEditor")
+                                       multidocref("ImGuiNodeEditor"),
+                                       multidocref("ImGuiColorTextEdit")
                                    ]),
                             Column("Testing",
                                    [
